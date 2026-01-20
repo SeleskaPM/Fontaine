@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClInclude Include="source\UTF8CPP\utf8\checked.h" />
+    <ClInclude Include="source\UTF8CPP\utf8\core.h" />
+    <ClInclude Include="source\UTF8CPP\utf8\cpp11.h" />
+    <ClInclude Include="source\UTF8CPP\utf8\cpp17.h" />
+    <ClInclude Include="source\UTF8CPP\utf8\cpp20.h" />
+    <ClInclude Include="source\UTF8CPP\utf8\unchecked.h" />
+    <ClInclude Include="source\UTF8CPP\utf8.h" />
+    <ClInclude Include="source\application.hpp" />
+    <ClInclude Include="source\maxrects.hpp" />
+    <ClInclude Include="source\mystdint.hpp" />
+    <ClInclude Include="source\mywindows.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="source\application.cpp" />
+    <ClCompile Include="source\main.cpp" />
+    <ClCompile Include="source\maxrects.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="third-party-licenses\FreeType.txt" />
+    <Text Include="third-party-licenses\libpng.txt" />
+    <Text Include="third-party-licenses\UTF8-CPP.txt" />
+    <Text Include="License.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".gitignore" />
+    <None Include="Manual.html" />
+    <None Include="README.md" />
+    <None Include=".editorconfig" />
+  </ItemGroup>
+</Project>

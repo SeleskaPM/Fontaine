@@ -16,7 +16,7 @@ struct Rect {
 
 /*
 This class implements the Maximal Rectangles (Best Area Fit variation) algorithm
-as described in Jukka Jylänki's document: https://github.com/juj/RectangleBinPack/blob/master/RectangleBinPack.pdf
+described in Jukka Jylänki's document: https://github.com/juj/RectangleBinPack/blob/master/RectangleBinPack.pdf
 */
 class Bin {
 public:

@@ -9,7 +9,8 @@
             "defines": [
                 "_DEBUG",
                 "UNICODE",
-                "_UNICODE"
+                "_UNICODE",
+                "__cplusplus=202002L"
             ],
             "windowsSdkVersion": "10.0.26100.0",
             "cStandard": "c17",

@@ -62,7 +62,7 @@ void Bin::layout_bulk(std::vector<Rect>& container)
                 ++iter2;
             }
         }
-        /* validate the new free rectangles against the old free rectangles */
+        /* validate the new free rectangles against the other free rectangles */
         for(auto iter1 = m_free_rectangles.cbegin(); iter1 != m_free_rectangles.cend(); ++iter1) {
             for(auto iter2 = m_new_free_rectangles.cbegin(); iter2 != m_new_free_rectangles.cend();) {
                 if(inside(*iter1, *iter2)) {

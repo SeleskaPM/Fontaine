@@ -167,10 +167,13 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClInclude Include="source\application.hpp" />
-    <ClInclude Include="source\maxrects.hpp" />
+    <ClInclude Include="source\App.hpp" />
+    <ClInclude Include="source\MaxRects3.hpp" />
+    <ClInclude Include="source\MaxRects2.hpp" />
     <ClInclude Include="source\mystdint.hpp" />
     <ClInclude Include="source\mywindows.h" />
+    <ClInclude Include="source\Rect.hpp" />
+    <ClInclude Include="source\Skyline.hpp" />
     <ClInclude Include="source\UTF8CPP\utf8.h" />
     <ClInclude Include="source\UTF8CPP\utf8\checked.h" />
     <ClInclude Include="source\UTF8CPP\utf8\core.h" />
@@ -180,9 +183,12 @@
     <ClInclude Include="source\UTF8CPP\utf8\unchecked.h" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="source\application.cpp" />
+    <ClCompile Include="source\App.cpp" />
     <ClCompile Include="source\main.cpp" />
-    <ClCompile Include="source\maxrects.cpp" />
+    <ClCompile Include="source\MaxRects3.cpp" />
+    <ClCompile Include="source\MaxRects2.cpp" />
+    <ClCompile Include="source\Skyline.cpp" />
+    <ClCompile Include="source\Rect.cpp" />
   </ItemGroup>
   <ItemGroup>
     <Text Include="License.txt" />

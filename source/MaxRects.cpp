@@ -1,4 +1,4 @@
-#include "MaxRects3.hpp"
+#include "MaxRects.hpp"
 #include <algorithm>
 #include <cstring>
 

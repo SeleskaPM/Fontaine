@@ -168,7 +168,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClInclude Include="source\App.hpp" />
-    <ClInclude Include="source\MaxRects3.hpp" />
+    <ClInclude Include="source\MaxRects.hpp" />
     <ClInclude Include="source\MaxRects2.hpp" />
     <ClInclude Include="source\mystdint.hpp" />
     <ClInclude Include="source\mywindows.h" />
@@ -185,7 +185,7 @@
   <ItemGroup>
     <ClCompile Include="source\App.cpp" />
     <ClCompile Include="source\main.cpp" />
-    <ClCompile Include="source\MaxRects3.cpp" />
+    <ClCompile Include="source\MaxRects.cpp" />
     <ClCompile Include="source\MaxRects2.cpp" />
     <ClCompile Include="source\Skyline.cpp" />
     <ClCompile Include="source\Rect.cpp" />

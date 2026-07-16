@@ -13,7 +13,7 @@
     <ClInclude Include="source\mywindows.h" />
     <ClInclude Include="source\Skyline.hpp" />
     <ClInclude Include="source\Rect.hpp" />
-    <ClInclude Include="source\MaxRects3.hpp" />
+    <ClInclude Include="source\MaxRects.hpp" />
     <ClInclude Include="source\MaxRects2.hpp" />
   </ItemGroup>
   <ItemGroup>
@@ -21,7 +21,7 @@
     <ClCompile Include="source\main.cpp" />
     <ClCompile Include="source\Skyline.cpp" />
     <ClCompile Include="source\Rect.cpp" />
-    <ClCompile Include="source\MaxRects3.cpp" />
+    <ClCompile Include="source\MaxRects.cpp" />
     <ClCompile Include="source\MaxRects2.cpp" />
   </ItemGroup>
   <ItemGroup>
